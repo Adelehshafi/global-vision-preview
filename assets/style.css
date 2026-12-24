@@ -670,3 +670,5 @@ html[lang="en"]{--fa:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",
 .demo-bar .db-lang{position:static}
 @media (max-width:720px){.demo-bar{justify-content:space-between}.demo-bar .db-call{margin-inline-start:auto}}
 @media (max-width:480px){.demo-bar>.db-txt{display:none}}
+/* Narrow phones: long button labels wrap instead of widening the page */
+@media (max-width:420px){.faq__grid{grid-template-columns:minmax(0,1fr)}.faq__side .btn{white-space:normal;text-align:center}}
